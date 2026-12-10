@@ -34,6 +34,9 @@
       <webServer id="d6ec5385-8992-44f8-b083-42cf93e25084" name="tec-local" url="https://tec.lndo.site/">
         <fileTransfer accessType="LOCAL" port="0" />
       </webServer>
+      <webServer id="44985dcb-9e51-4c2c-8531-6165a2440b01" name="localhost" url="http://localhost:8888">
+        <fileTransfer mountedRoot="$USER_HOME$/Dev/lando/sites/wooDev" accessType="MOUNT" port="0" />
+      </webServer>
     </option>
   </component>
 </application>
