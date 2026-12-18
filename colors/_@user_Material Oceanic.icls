@@ -275,7 +275,9 @@
     </option>
     <option name="CONSOLE_RED_OUTPUT">
       <value>
-        <option name="FOREGROUND" value="c61138" />
+        <option name="FOREGROUND" value="ffffff" />
+        <option name="BACKGROUND" value="760b0b" />
+        <option name="FONT_TYPE" value="1" />
       </value>
     </option>
     <option name="CONSOLE_YELLOW_OUTPUT">
